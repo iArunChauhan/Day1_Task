@@ -1,0 +1,77 @@
+*{
+    margin:0px;
+    padding:0px;
+    box-sizing: border-box;
+}
+
+
+
+
+.header {
+    background: #fff;
+    display: flex;
+    align-items: center;       
+    justify-content: space-evenly; 
+    width:100vw;
+    height: 80px;              
+}
+
+
+.box-1 img {
+    height: 65px;
+    width: 45px;
+}
+
+
+.list {
+    display: flex;
+    gap: 25px;                
+    list-style: none;
+}
+
+.list li a {
+    text-decoration: none;
+    color: #2c2a2a;
+    font-weight: 500;
+
+}
+
+.section{
+    display: flex;
+    padding: 3rem;;
+    background-color:#ffffff;
+    
+}
+.content{
+    border:2px;
+
+    width:65%;
+    
+}
+.form{
+    border:2px solid rgba(255, 255, 255, 0.699);
+    padding:2rem;
+    width:35%;
+}
+.content>p{
+    padding-top:1rem;
+    padding-right:2rem;
+    font-size:1.2rem;
+}
+.content>button{
+    background-color: #fff;
+    border:2px solid whitesmoke;
+    color:rgb(69, 113, 255);
+    padding:1.4rem;
+    font-size: medium;
+   
+    
+}
+.form>input{
+    border:1px solid rgba(41, 41, 41, 0.644);
+    margin: 8px;
+    width:  25rem;
+    height: 3rem;
+    background-color: whitesmoke;
+    padding-left:1rem;
+}
